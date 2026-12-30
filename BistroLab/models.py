@@ -6,3 +6,7 @@ class Dish:
 
     def __str__(self):
         return f"{self._name}: {self._price} тг, {self._calories} ккал"
+
+    # Тағамның жеңіл екенін анықтайды
+    def is_light(self):
+        return self._calories < 400
