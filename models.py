@@ -7,6 +7,9 @@ class Dish:
     def __str__(self):
         return f"{self._name}: {self._price} тг, {self._calories} ккал"
 
+<<<<<<< Updated upstream
     # Тағамның жеңіл екенін анықтайды
+=======
+>>>>>>> Stashed changes
     def is_light(self):
         return self._calories < 400
