@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BistroLab - Кафе мәзірі</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Bistro<span>Lab</span></h2>
+    <nav>
+        <a href="#home">Басты бет</a>
+        <a href="#menu">Мәзір</a>
+        <a href="#about">Біз туралы</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <p class="small">ҚОШ КЕЛДІҢІЗ!</p>
+        <h1>Дәмді тағам —<br>жақсы көңіл-күй!</h1>
+        <p>Сізге арналған жаңа әрі дәмді тағамдар.</p>
+        <a href="#menu" class="btn">Мәзірді көру</a>
+    </div>
+    <div class="food">🍔 🥗 🍕</div>
+</section>
+
+<section class="menu" id="menu">
+    <h2>Біздің мәзір</h2>
+
+    <div class="filters">
+        <button onclick="showMenu('all')">Барлығы</button>
+        <button onclick="showMenu('light')">Жеңіл тағамдар</button>
+    </div>
+
+    <div id="menuList" class="cards"></div>
+</section>
+
+<section class="about" id="about">
+    <h2>BistroLab туралы</h2>
+    <p>Біз сапалы, дәмді және жаңа тағамдар ұсынамыз.
+       Біздің мәзірден өзіңізге ұнайтын тағамды таңдаңыз!</p>
+</section>
+
+<footer>
+    © 2026 BistroLab. Барлық құқықтар қорғалған.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

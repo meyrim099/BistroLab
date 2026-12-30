@@ -1,0 +1,178 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fbfaf6;
+    color: #26372d;
+}
+
+header {
+    background: white;
+    padding: 22px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #245b45;
+}
+
+header h2 span {
+    color: #d28a4b;
+}
+
+nav a {
+    text-decoration: none;
+    color: #26372d;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+.hero {
+    background: #e9f2e9;
+    padding: 85px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.small {
+    color: #bd8047;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 20px 0;
+    color: #245b45;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #245b45;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.food {
+    font-size: 85px;
+}
+
+.menu {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+.menu h2, .about h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.filters {
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    background: #245b45;
+    color: white;
+    cursor: pointer;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px #00000010;
+}
+
+.card .emoji {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin: 8px;
+    color: #68746c;
+}
+
+.price {
+    color: #245b45;
+    font-weight: bold;
+}
+
+.tag {
+    color: #267342;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.about {
+    background: white;
+    margin: 20px 10% 60px;
+    padding: 40px;
+    text-align: center;
+    border-radius: 14px;
+}
+
+.about p {
+    line-height: 1.7;
+}
+
+footer {
+    background: #203e31;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
